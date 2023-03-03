@@ -146,8 +146,57 @@ https://en.wikipedia.org/wiki/Pitch_(music)
 
 https://www.twinkl.de/teaching-wiki/pitch
 
-Duration
-Fuzzy-Logic
-Division
-Division in Fuzzy-Logic
-Intervals in Music
+## Duration
+https://www.investopedia.com/terms/d/duration.asp
+
+https://www.merriam-webster.com/dictionary/duration
+
+https://t2informatik.de/en/smartpedia/duration/
+
+https://www.vocabulary.com/dictionary/duration
+
+https://dictionary.cambridge.org/dictionary/english/duration
+
+## Fuzzy-Logic
+https://www.techtarget.com/searchenterpriseai/definition/fuzzy-logic
+
+https://en.wikipedia.org/wiki/Fuzzy_logic
+
+http://en.citizendium.org/wiki/Formal_fuzzy_logic
+
+http://www.fuzzytech.com/binaries/ieccd1.pdf
+
+http://plato.stanford.edu/entries/logic-fuzzy/
+
+## Division
+https://www.splashlearn.com/math-vocabulary/division/division
+
+https://www.twinkl.de/teaching-wiki/division
+
+https://www.mathsisfun.com/numbers/division.html
+
+https://thirdspacelearning.com/us/blog/what-is-division/
+
+https://en.wikipedia.org/wiki/Division_(mathematics)
+
+## Division in Fuzzy-Logic
+https://www.researchgate.net/publication/351120567_Subtraction_and_division_operations_on_intuitionistic_fuzzy_sets_derived_from_the_Hamming_distance
+
+https://www.researchgate.net/figure/Demonstration-of-a-fuzzy-division-c-a-b_fig5_285600180
+
+https://de.mathworks.com/help/fuzzy/fuzarith.html
+
+https://journals.pan.pl/Content/105767/PDF/10.1515bpasts-2017-0055.pdf
+
+https://www.youtube.com/watch?v=8oe58y_UFUw
+
+## Intervals in Music
+https://en.wikipedia.org/wiki/Interval_(music)
+
+https://archive.org/details/essentialsofmusi00gard
+
+https://www.britannica.com/art/interval-music
+
+http://gerdbreitenbach.de/lissajous/lissajous.html
+
+https://archive.org/details/1918elementsofhar00emeruoft
